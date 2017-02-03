@@ -87,7 +87,7 @@ The revisit when/if a custom element integration method makes sense.
     ```
   * Depend on [pym.js via npm](http://npm.im/pym.js)
   * **question**: Should coral-embed-talk be its own npm module (with its own package.json)? Or should coralproject/talk's package.json get the new pym.js (and future) dependencies? (Ben: I usually do the former)
-  * Build via webpack
+* Build via webpack (use existing talk webpack config? or create a new one that only worries about this new module?)
 * Expose the built version of the embed code library via the talk web app (this is what the embed code will load)
   * can be fronted by a CDN in production
 * Update Talk admin panel 'get embed code' page to use the new format
