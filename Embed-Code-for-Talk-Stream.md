@@ -33,7 +33,9 @@ Ideally <= 1 global variable
 <script src="https://your-talk-installation/libs/Talk.js" />
 <div id="comments-section-{nonce}"></div>
 <script>
-CoralProject.Talk.render(document.getElementById('comments-section-{nonce}'))
+CoralProject.Talk.render(document.getElementById('comments-section-{nonce}'), {
+  title: 'Comments Section'
+})
 </script>
 ```
 
