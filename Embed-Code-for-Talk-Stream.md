@@ -10,6 +10,7 @@ There are at least two contexts in which the embed code will be used:
 * What parameters does an embedder need to be able provide to customize Talk?
   * `title` - rendered in the widget at the top (I think)?
   * Talk Installation base URL (or maybe this can be inferred without explicit user input)
+  * `asset` - id or url of asset that is the parent of all comments shown in the stream
 * With production traffic patterns, it usually becomes advantageous to load scripts from a CDN. Where should the embed code library be served from (in dev, staging, production use cases)?
 * Will customers want to load the embedding lib through a script loader like RequireJS, npm, etc?
 
