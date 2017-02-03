@@ -19,6 +19,7 @@ There are at least two contexts in which the embed code will be used:
 ## Edge Cases
 
 * The customer's web site may be a rich web application (i.e. 'Single Page App'). In this case, the embed code may not be present in the initial HTML sent from the server. It may be dynamically inserted later in the page life cycle. Talk should support this use case (either in the primary embed code, or via special instructions for this type of page)
+* There should be able to be two (or more) separately-configured Talk widgets in one web page
 
 ## Possible APIs
 
@@ -74,9 +75,9 @@ The revisit when/if a custom element integration method makes sense.
 
 ## Implementation Plan
 
-[ ] Create a new logical module, e.g. coral-embed-talk (in [client/](https://github.com/coralproject/talk/tree/master/client)?)
-[ ] It will define a global namespace variable, e.g. window.Talk or window.CoralProject.Talk
-[ ] There will be a method to render talk in an HTML element, basically encapsulating the current embed code
+* Create a new logical module, e.g. coral-embed-talk (in [client/](https://github.com/coralproject/talk/tree/master/client)?)
+* It will define a global namespace variable, e.g. window.Talk or window.CoralProject.Talk
+* There will be a method to render talk in an HTML element, basically encapsulating the current embed code
     ```
     <div id='coralStreamEmbed'></div>
     <script type='text/javascript' src='https://pym.nprapps.org/pym.v1.min.js'></script>
@@ -85,6 +86,6 @@ The revisit when/if a custom element integration method makes sense.
   * Depend on [pym.js via npm](http://npm.im/pym.js)
   * **question**: Should coral-embed-talk be its own npm module (with its own package.json)? Or should coralproject/talk's package.json get the new pym.js (and future) dependencies? (Ben: I usually do the former)
   * Build via webpack
-[ ] Expose the built version of the embed code library via the talk web app (this is what the embed code will load)
+* Expose the built version of the embed code library via the talk web app (this is what the embed code will load)
   * can be fronted by a CDN in production
-[ ] Update Talk admin panel 'get embed code' page to use the new format
+* Update Talk admin panel 'get embed code' page to use the new format
