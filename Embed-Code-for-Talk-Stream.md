@@ -71,3 +71,15 @@ Even if the HTML API is ever required, the custom element implementation will be
 Implement the JavaScript API for now.
 
 The revisit when/if a custom element integration method makes sense.
+
+## Implementation Plan
+
+* Create a new logical module, e.g. coral-embed-talk (in [client/](https://github.com/coralproject/talk/tree/master/client)?)
+* It will define a global namespace variable, e.g. window.Talk or window.CoralProject.Talk
+* There will be a method to render talk in an HTML element, basically encapsulating the current embed code
+    ```
+    <div id='coralStreamEmbed'></div>
+    <script type='text/javascript' src='https://pym.nprapps.org/pym.v1.min.js'></script>
+    <script>var pymParent = new pym.Parent('coralStreamEmbed', 'https://talk-stg.coralproject.net/embed/stream', {title: 'Comments'});</script>
+    ```
+* Update Talk admin panel 'get embed code' page to use the new format
