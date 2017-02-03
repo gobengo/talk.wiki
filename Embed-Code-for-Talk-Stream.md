@@ -8,6 +8,8 @@ There are at least two contexts in which the embed code will be used:
 
 * What browsers should the embed code support? (or similar, what browser features must an embedder be sure to polyfill? or should the embed code automagically polyfill anything?)
 * What parameters does an embedder need to be able provide to customize Talk?
+  * `title` - rendered in the widget at the top (I think)?
+  * Talk Installation base URL (or maybe this can be inferred without explicit user input)
 * With production traffic patterns, it usually becomes advantageous to load scripts from a CDN. Where should the embed code library be served from (in dev, staging, production use cases)?
 * Will customers want to load the embedding lib through a script loader like RequireJS, npm, etc?
 
